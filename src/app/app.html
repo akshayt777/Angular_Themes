@@ -1,0 +1,59 @@
+
+<div class="container mb-5 mt-5" style="margin-top: 20px;">
+  <button mat-raised-button (click)="changeTheme('azure')" class="mr-10">Azure / Blue</button>
+  <button mat-raised-button (click)="changeTheme('rose')"  class="mr-10">Rose / Red</button>
+  <button mat-raised-button (click)="changeTheme('magenta')"  class="mr-10">Magenta / Violet</button>
+  <button mat-raised-button (click)="changeTheme('cyan')"  class="mr-10">Cyan / Orange</button>
+</div>
+
+
+
+<div class="container">
+  <section class="mb-10">
+    <button matButton>Text</button>
+    <div class="example-button-row">
+      <button matButton>Basic</button>
+      <button matButton disabled>Disabled</button>
+      <a matButton href="https://www.google.com/" target="_blank">Link</a>
+    </div>
+  </section>
+  <mat-divider/>
+  <section class="mb-10">
+    
+    <button matButton>Elevated</button>
+    <div class="example-button-row ">
+      <button matButton="elevated" class="mr-10">Basic</button>
+      
+      <button matButton="elevated" disabled  class="mr-10">Disabled</button>
+      <a matButton="elevated" href="https://www.google.com/" target="_blank">Link</a>
+    </div>
+  </section>
+  <mat-divider/>
+  <section class="mb-10">
+    <!-- <div class="example-label mrTopBottom">Outlined</div> -->
+    <button matButton>Outlined</button>
+    <div class="example-button-row">
+      <button matButton="outlined" class="mr-10">Basic</button>
+      <button matButton="outlined" disabled class="mr-10">Disabled</button>
+      <a matButton="outlined" href="https://www.google.com/" target="_blank">Link</a>
+    </div>
+  </section >
+  <mat-divider/>
+  <section class="mb-10">
+    
+    <button matButton>Filled</button>
+    <div class="example-button-row">
+      <button matButton="filled" class="mr-10">Basic</button>
+      <button matButton="filled" disabled class="mr-10">Disabled</button>
+      <a matButton="filled" href="https://www.google.com/" target="_blank">Link</a>
+    </div>
+  </section>
+  <mat-divider/>
+
+</div>
+
+
+
+<router-outlet></router-outlet>
+
+
